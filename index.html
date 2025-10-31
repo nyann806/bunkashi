@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>飛鳥〜室町の文化の変遷 | わかりやすい解説</title>
+    <!-- Tailwind CSSの読み込み -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* フォント設定 - 日本語の視認性を考慮 */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+        }
+        .culture-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .culture-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body>
+    <script>
+        // アコーディオン機能（セクションの開閉）
+        function toggleSection(id) {
+            const content = document.getElementById(id);
+            const button = document.querySelector(`#toggle-${id}`);
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                button.textContent = '▲ 閉じる';
+            } else {
+                content.classList.add('hidden');
+                button.textContent = '▼ 詳細を見る';
+            }
+        }
+    </script>
+
+    <div class="max-w-5xl mx-auto p-4 sm:p-8">
+        <!-- ヘッダー -->
+        <header class="text-center mb-10 p-6 bg-white rounded-xl shadow-lg border-b-4 border-indigo-500">
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-gray-800 mb-2">
+                日本文化の変遷：飛鳥から室町へ
+            </h1>
+            <p class="text-lg text-gray-600">
+                仏教の伝来から武士と禅の融合まで、文化の変化を時代の流れに沿って辿ります。
+            </p>
+        </header>
+
+        <!-- 文化変遷セクション -->
+        <div id="timeline">
+            <!-- 1. 飛鳥文化 (仏教伝来と受容) -->
+            <section class="mb-10 p-6 bg-white rounded-xl shadow-md border-l-8 border-yellow-500">
+                <h2 class="text-2xl font-bold text-gray-700 mb-4 flex items-center">
+                    <span class="mr-3 text-yellow-500">1.</span> 飛鳥文化 (6世紀末〜8世紀初頭)
+                    <button id="toggle-asuka" onclick="toggleSection('asuka-content')" class="ml-auto text-sm text-indigo-600 hover:text-indigo-800 focus:outline-none">
+                        ▼ 詳細を見る
+                    </button>
+                </h2>
+                <div id="asuka-content" class="hidden pt-4">
+                    <p class="mb-4 text-gray-600 border-l-4 border-yellow-300 pl-3">
+                        <span class="font-semibold">【時代背景】</span> 仏教が伝来し、推古天皇や聖徳太子を中心に仏教文化が花開いた、日本初の仏教文化です。中国（六朝・隋）の影響が強いのが特徴です。
+                    </p>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="culture-card p-4 bg-yellow-50 border border-yellow-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-yellow-700 mb-1">キーワード</h3>
+                            <p class="text-gray-800">仏教伝来、聖徳太子、大陸の影響</p>
+                        </div>
+                        <div class="culture-card p-4 bg-yellow-50 border border-yellow-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-yellow-700 mb-1">特徴的な美術</h3>
+                            <p class="text-gray-800">威厳ある姿の仏像、重厚感</p>
+                        </div>
+                        <div class="culture-card p-4 bg-yellow-50 border border-yellow-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-yellow-700 mb-1">代表作品</h3>
+                            <p class="text-gray-800">法隆寺（金堂・五重塔）、法隆寺 釈迦三尊像</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. 天平文化 (奈良の国際色豊かな仏教文化) -->
+            <section class="mb-10 p-6 bg-white rounded-xl shadow-md border-l-8 border-red-500">
+                <h2 class="text-2xl font-bold text-gray-700 mb-4 flex items-center">
+                    <span class="mr-3 text-red-500">2.</span> 天平文化 (8世紀中頃)
+                    <button id="toggle-tenpyo" onclick="toggleSection('tenpyo-content')" class="ml-auto text-sm text-indigo-600 hover:text-indigo-800 focus:outline-none">
+                        ▼ 詳細を見る
+                    </button>
+                </h2>
+                <div id="tenpyo-content" class="hidden pt-4">
+                    <p class="mb-4 text-gray-600 border-l-4 border-red-300 pl-3">
+                        <span class="font-semibold">【時代背景】</span> 平城京に都が置かれ、律令国家が完成した時代。唐（中国）の最盛期の文化を積極的に取り入れ、国際色豊かで華やかな貴族・仏教文化が栄えました。
+                    </p>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="culture-card p-4 bg-red-50 border border-red-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-red-700 mb-1">キーワード</h3>
+                            <p class="text-gray-800">国際色、華麗、東大寺（国家仏教）</p>
+                        </div>
+                        <div class="culture-card p-4 bg-red-50 border border-red-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-red-700 mb-1">特徴的な美術</h3>
+                            <p class="text-gray-800">写実的、ふくよかな表情、乾漆造・塑像</p>
+                        </div>
+                        <div class="culture-card p-4 bg-red-50 border border-red-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-red-700 mb-1">代表作品</h3>
+                            <p class="text-gray-800">東大寺 大仏（廬舎那仏）、正倉院宝物、興福寺 阿修羅像</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. 国風文化 (日本の独自性の確立) -->
+            <section class="mb-10 p-6 bg-white rounded-xl shadow-md border-l-8 border-blue-500">
+                <h2 class="text-2xl font-bold text-gray-700 mb-4 flex items-center">
+                    <span class="mr-3 text-blue-500">3.</span> 国風文化 (9世紀末〜11世紀)
+                    <button id="toggle-kokufu" onclick="toggleSection('kokufu-content')" class="ml-auto text-sm text-indigo-600 hover:text-indigo-800 focus:outline-none">
+                        ▼ 詳細を見る
+                    </button>
+                </h2>
+                <div id="kokufu-content" class="hidden pt-4">
+                    <p class="mb-4 text-gray-600 border-l-4 border-blue-300 pl-3">
+                        <span class="font-semibold">【時代背景】</span> 遣唐使の廃止（894年）により、大陸文化の影響から離れ、日本の風土や生活感情に根ざした独自の優美な貴族文化が栄えました。
+                    </p>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="culture-card p-4 bg-blue-50 border border-blue-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-blue-700 mb-1">キーワード</h3>
+                            <p class="text-gray-800">優美、仮名文字、浄土信仰（末法思想）</p>
+                        </div>
+                        <div class="culture-card p-4 bg-blue-50 border border-blue-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-blue-700 mb-1">特徴的な美術</h3>
+                            <p class="text-gray-800">繊細、やわらかい表現、平等院鳳凰堂</p>
+                        </div>
+                        <div class="culture-card p-4 bg-blue-50 border border-blue-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-blue-700 mb-1">代表作品</h3>
+                            <p class="text-gray-800">源氏物語、土佐派（大和絵）、平等院鳳凰堂</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. 鎌倉文化 (武士のリアリズム) -->
+            <section class="mb-10 p-6 bg-white rounded-xl shadow-md border-l-8 border-green-500">
+                <h2 class="text-2xl font-bold text-gray-700 mb-4 flex items-center">
+                    <span class="mr-3 text-green-500">4.</span> 鎌倉文化 (13世紀)
+                    <button id="toggle-kamakura" onclick="toggleSection('kamakura-content')" class="ml-auto text-sm text-indigo-600 hover:text-indigo-800 focus:outline-none">
+                        ▼ 詳細を見る
+                    </button>
+                </h2>
+                <div id="kamakura-content" class="hidden pt-4">
+                    <p class="mb-4 text-gray-600 border-l-4 border-green-300 pl-3">
+                        <span class="font-semibold">【時代背景】</span> 武士が政治の中心となり、剛健で素朴な武士の気風や、庶民の間に広がる新しい仏教（浄土宗・禅宗など）の影響を強く受けた文化です。
+                    </p>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="culture-card p-4 bg-green-50 border border-green-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-green-700 mb-1">キーワード</h3>
+                            <p class="text-gray-800">写実性、武士の気風、庶民的、新仏教</p>
+                        </div>
+                        <div class="culture-card p-4 bg-green-50 border border-green-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-green-700 mb-1">特徴的な美術</h3>
+                            <p class="text-gray-800">力強い彫刻（運慶・快慶）、肖像画の発展</p>
+                        </div>
+                        <div class="culture-card p-4 bg-green-50 border border-green-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-green-700 mb-1">代表作品</h3>
+                            <p class="text-gray-800">東大寺 金剛力士像、源平盛衰記（軍記物語）</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. 室町文化 (武士と貴族の融合、禅の影響) -->
+            <section class="mb-10 p-6 bg-white rounded-xl shadow-md border-l-8 border-purple-500">
+                <h2 class="text-2xl font-bold text-gray-700 mb-4 flex items-center">
+                    <span class="mr-3 text-purple-500">5.</span> 室町文化 (14世紀〜16世紀)
+                    <button id="toggle-muromachi" onclick="toggleSection('muromachi-content')" class="ml-auto text-sm text-indigo-600 hover:text-indigo-800 focus:outline-none">
+                        ▼ 詳細を見る
+                    </button>
+                </h2>
+                <div id="muromachi-content" class="hidden pt-4">
+                    <p class="mb-4 text-gray-600 border-l-4 border-purple-300 pl-3">
+                        <span class="font-semibold">【時代背景】</span> 室町幕府の成立により、公家（貴族）文化と武家（武士）文化、さらに禅宗（禅）の影響が融合し、洗練された文化が発展しました。特に「北山文化」と「東山文化」の二つの側面があります。
+                    </p>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="culture-card p-4 bg-purple-50 border border-purple-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-purple-700 mb-1">キーワード</h3>
+                            <p class="text-gray-800">禅宗の影響、融合、侘び・寂び、水墨画</p>
+                        </div>
+                        <div class="culture-card p-4 bg-purple-50 border border-purple-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-purple-700 mb-1">特徴的な文化</h3>
+                            <p class="text-gray-800">能（観阿弥・世阿弥）、茶の湯、生け花、枯山水</p>
+                        </div>
+                        <div class="culture-card p-4 bg-purple-50 border border-purple-200 rounded-lg shadow">
+                            <h3 class="font-bold text-lg text-purple-700 mb-1">代表作品</h3>
+                            <p class="text-gray-800">金閣（北山）、銀閣（東山）、雪舟（水墨画）</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- まとめ -->
+        <footer class="text-center mt-12 p-6 bg-white rounded-xl shadow-lg border-t-4 border-indigo-500">
+            <h3 class="text-xl font-bold text-gray-800 mb-3">
+                まとめ：文化変遷の流れ
+            </h3>
+            <ul class="text-left text-gray-700 space-y-2 max-w-2xl mx-auto">
+                <li class="p-2 rounded-lg bg-gray-50">
+                    <span class="font-semibold text-yellow-500">飛鳥・天平</span>: 大陸文化の受容と国家仏教による<span class="font-bold">国際色豊かな文化</span>の形成。
+                </li>
+                <li class="p-2 rounded-lg bg-gray-50">
+                    <span class="font-semibold text-blue-500">国風文化</span>: 遣唐使廃止による<span class="font-bold">日本の独自性（優美さ）</span>の確立。
+                </li>
+                <li class="p-2 rounded-lg bg-gray-50">
+                    <span class="font-semibold text-green-500">鎌倉文化</span>: 武士による<span class="font-bold">素朴で力強いリアリズム</span>の重視。
+                </li>
+                <li class="p-2 rounded-lg bg-gray-50">
+                    <span class="font-semibold text-purple-500">室町文化</span>: 貴族・武士・禅の融合による<span class="font-bold">「わび・さび」に代表される洗練された文化</span>へ。
+                </li>
+            </ul>
+        </footer>
+    </div>
+</body>
+</html>
+
